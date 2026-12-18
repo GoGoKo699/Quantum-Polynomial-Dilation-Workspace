@@ -150,7 +150,7 @@ The exact expectation identity uses the actual compression $`\widetilde A=J^\dag
 \lVert p(\widetilde A)-p(A)\rVert
 &\leq\epsilon_0\sum_{k=1}^{L}k|c_k|\\
 &\leq\epsilon_0
-\sqrt{\frac{L(L+1)(2L+1)}6}.
+\left(L(L+1)(2L+1)/6\right)^{1/2}.
 \end{aligned}
 ```
 
