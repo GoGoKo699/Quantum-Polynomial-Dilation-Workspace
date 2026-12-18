@@ -1,0 +1,27 @@
+# Quantum Polynomial Dilation Workspace
+
+Ordinary analytic matrix polynomials of possibly nonnormal contractions; coherent phase-bank compilation and uniform reusable-dilation dimensions.
+
+## Scientific account
+
+- [README](README.md): problem, principal mathematical results, open question, scope.
+- [Scientific overview](science/README.md): proof route.
+- [Model and comparisons](science/model-and-comparisons.md): exact supplied block encoding, exact clock baseline, three distinct quantifier contracts.
+- [Coherent phase bank](science/coherent-phase-bank.md): fixed target, operator-norm concentration, coherent circuit, query and precision accounting.
+- [Universal dilation dimension](science/universal-dimension.md): scalar and complete fixed-error orders at the zero contraction; complete analytical proofs.
+- [Related work](references/RELATED_WORK.md)
+- [Bibliography](references/references.bib)
+
+## Learning
+
+- [Lin bridge](learning/LIN_BRIDGE.md)
+- [Thirty milestones](learning/MILESTONES.md)
+
+## Reproduction
+
+- [Verification instructions](verification/README.md)
+- [Unified runner](tests/run_verification.py)
+- [Phase bank numerical tests](tests/verify_phase_bank.py)
+- [Uniform-dilation numerical tests](tests/verify_universal_dimension.py)
+
+Fixed-target bank width is independent of degree at fixed signal dimension, error and confidence; scalar-uniform dimension at zero is Theta_epsilon(d+L), complete dimension Theta(d(L+1)). These promises are different. The scalar upper is existential; no general circuit lower bound or end-to-end gate advantage is established.
